@@ -1,0 +1,14 @@
+name: EconomyVaultPlugin
+version: 1.0.0
+main: pl.aleksander.economy.EconomyVaultPlugin
+api-version: '1.21'
+softdepend: [Vault]
+commands:
+  balance:
+    aliases: [bal, money]
+    description: Sprawdza saldo
+  pay:
+    description: Przelewa środki innemu graczowi
+  eco:
+    description: Zarządzanie ekonomią
+    permission: economy.admin
